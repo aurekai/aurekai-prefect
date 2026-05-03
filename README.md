@@ -6,7 +6,7 @@
 
 Aurekai integration surface for Prefect.
 
-Status: planned
+Status: active
 Type: workflow
 
 ## Core Template Set
